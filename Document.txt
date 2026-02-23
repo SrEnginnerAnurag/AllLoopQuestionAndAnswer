@@ -1,0 +1,9 @@
+OOps Concept --->   Object-Oriented Programming.
+
+there are 4 piller 
+
+1. Abstraction --> the the unnesseccery thing to the usser.
+2.Encapsulation -->  Public(Har jagah Access) , Private(usi Class me Access) , Internal(usi Project me Access), protected().  iska use hm Access mordifier ka use kar ke karte hai.  isse hm                                                                                         chejo ko hide karte hai.
+3. polymorphism --> 
+4. Inherritance -->   we give the Property Base(parent) Class to Derrive(Child) Class, Only 1 class ko hi inherrite kiya jata hai.
+                      Multilable Inherritance possible hai.
